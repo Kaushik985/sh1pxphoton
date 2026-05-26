@@ -2,7 +2,6 @@ import { About } from "@/components/sections/About";
 import { Countdown } from "@/components/sections/Countdown";
 import { FAQ } from "@/components/sections/FAQ";
 import { Footer } from "@/components/sections/Footer";
-import { Gallery } from "@/components/sections/Gallery";
 import { Hero } from "@/components/sections/Hero";
 import { Nav } from "@/components/sections/Nav";
 import { Prizes } from "@/components/sections/Prizes";
@@ -24,7 +23,6 @@ export function LandingPage() {
         <Schedule />
         <WhoSection />
         <Prizes />
-        <Gallery />
         <FAQ />
         <Sponsors />
         <RegistrationForm />

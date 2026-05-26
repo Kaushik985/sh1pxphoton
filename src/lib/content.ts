@@ -199,7 +199,6 @@ export const ROLES: readonly Role[] = [
 ] as const;
 
 export interface Prize {
-  emoji: string;
   title: string;
   amount: string;
   desc: string;
@@ -207,19 +206,16 @@ export interface Prize {
 
 export const PRIZES: readonly Prize[] = [
   {
-    emoji: "🥇",
     title: "Grand Prize",
     amount: "$TBA",
     desc: "Best overall hack. Picked by the room and the judges. Velocity counts.",
   },
   {
-    emoji: "🚀",
     title: "Best Distribution Hack",
     amount: "$TBA",
     desc: "Sharpest answer to 'how does this find users?' Bonus points for a real signup live on stage.",
   },
   {
-    emoji: "⚡",
     title: "Best Agent-Native Demo",
     amount: "$TBA",
     desc: "The hack that makes you forget there used to be a screen. Voice, chat, or anything weirder.",
@@ -275,37 +271,6 @@ export const SPONSORS: readonly Sponsor[] = [
   { name: "Your logo here", status: "placeholder" },
   { name: "Your logo here", status: "placeholder" },
   { name: "Your logo here", status: "placeholder" },
-] as const;
-
-export interface GalleryImage {
-  src: string;
-  alt: string;
-}
-
-const UNSPLASH = (id: string, w = 1200) =>
-  `https://images.unsplash.com/${id}?auto=format&fit=crop&w=${w}&q=80`;
-
-export const GALLERY: readonly GalleryImage[] = [
-  {
-    src: UNSPLASH("photo-1551434678-e076c223a692"),
-    alt: "Hands on a keyboard during a hack session",
-  },
-  {
-    src: UNSPLASH("photo-1517048676732-d65bc937f952"),
-    alt: "Team huddle at a whiteboard",
-  },
-  {
-    src: UNSPLASH("photo-1556761175-5973dc0f32e7"),
-    alt: "Demo presentation in front of an audience",
-  },
-  {
-    src: UNSPLASH("photo-1559136555-9303baea8ebd"),
-    alt: "Whiteboard sketches mid-session",
-  },
-  {
-    src: UNSPLASH("photo-1521737604893-d14cc237f11d"),
-    alt: "Group photo of a hackathon cohort",
-  },
 ] as const;
 
 export const STATS = [

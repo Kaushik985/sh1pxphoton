@@ -32,13 +32,7 @@ export function Prizes() {
               transition={{ duration: 0.5, delay: i * 0.1 }}
               className="group relative border border-white/5 hover:border-[#D4A017]/30 transition-colors p-6 sm:p-8 md:p-10 flex flex-col items-start"
             >
-              <span
-                className="text-3xl sm:text-4xl mb-4 sm:mb-6"
-                aria-hidden="true"
-              >
-                {prize.emoji}
-              </span>
-              <div className="text-[9px] sm:text-[10px] tracking-[0.3em] uppercase text-[#D4A017]/80 mb-2 sm:mb-3">
+              <div className="text-[9px] sm:text-[10px] tracking-[0.3em] uppercase text-[#D4A017]/80 mb-3 sm:mb-4">
                 {prize.title}
               </div>
               <div className="font-serif text-2xl sm:text-3xl md:text-4xl text-white/90 tracking-[-0.02em] mb-4 sm:mb-6">
