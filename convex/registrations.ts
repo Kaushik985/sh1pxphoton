@@ -33,7 +33,8 @@ export const register = mutation({
     if (existing) {
       return {
         success: false,
-        message: "This email is already registered. See you on June 17th!",
+        message:
+          "This email is already registered. See you the June 26 weekend!",
         registrationId: undefined,
       };
     }
@@ -107,7 +108,7 @@ export const sendConfirmationEmail = internalAction({
             Hey ${registration.name},
           </p>
           <p style="color: rgba(255,255,255,0.7); font-size: 15px; line-height: 1.7; margin: 0 0 32px;">
-            Your spot at Ship × Photon House is confirmed. 24 hours, one build, one demo morning. Show up Wednesday with an idea — leave Thursday with something you shipped.
+            Your spot at Ship × Photon House is confirmed. 48 hours, no web, no mobile — just iMessage, WhatsApp, and SMS. Show up Friday morning, ship something agent-native by Sunday.
           </p>
 
           <div style="background: rgba(212, 160, 23, 0.08); border: 1px solid rgba(212, 160, 23, 0.25); border-radius: 12px; padding: 28px; margin: 0 0 32px;">
@@ -115,11 +116,11 @@ export const sendConfirmationEmail = internalAction({
             <table style="width: 100%; border-collapse: collapse;">
               <tr>
                 <td style="padding: 8px 0; color: rgba(255,255,255,0.5); font-size: 13px; width: 80px;">Dates</td>
-                <td style="padding: 8px 0; color: #ffffff; font-size: 14px; font-weight: 500;">June 17–18, 2026</td>
+                <td style="padding: 8px 0; color: #ffffff; font-size: 14px; font-weight: 500;">June 26–28, 2026</td>
               </tr>
               <tr>
                 <td style="padding: 8px 0; color: rgba(255,255,255,0.5); font-size: 13px;">Hours</td>
-                <td style="padding: 8px 0; color: #ffffff; font-size: 14px; font-weight: 500;">10:00 AM Wed → 10:00 AM Thu (24 hrs)</td>
+                <td style="padding: 8px 0; color: #ffffff; font-size: 14px; font-weight: 500;">Fri 10:00 AM → Sun 10:00 AM (48 hrs)</td>
               </tr>
               <tr>
                 <td style="padding: 8px 0; color: rgba(255,255,255,0.5); font-size: 13px;">Location</td>
@@ -145,12 +146,13 @@ export const sendConfirmationEmail = internalAction({
 
 Hey ${registration.name},
 
-Your spot at the 24-hour hackathon is confirmed.
+Your spot at the 48-hour Invisible Hack is confirmed.
 
 Event Details:
-- Dates: June 17–18, 2026
-- Hours: 10:00 AM Wed → 10:00 AM Thu (24 hrs)
+- Dates: June 26–28, 2026
+- Hours: Fri 10:00 AM → Sun 10:00 AM (48 hrs)
 - Location: Photon House, San Francisco
+- The Catch: No web. No mobile. Just iMessage, WhatsApp, and SMS.
 
 Exact address goes out 48 hours before the event. Bring your laptop, your idea, and your taste.
 
@@ -164,7 +166,8 @@ Exact address goes out 48 hours before the event. Bring your laptop, your idea, 
           project_name: projectName,
           project_secret: projectSecret,
           to_email: registration.email,
-          subject: "Ship × Photon House — You're In for the 24-Hour Hackathon",
+          subject:
+            "Ship × Photon House — You're In for the 48-Hour Invisible Hack",
           html_content: htmlContent,
           text_content: textContent,
           email_type: "notification",

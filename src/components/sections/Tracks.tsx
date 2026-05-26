@@ -16,7 +16,7 @@ export function Tracks() {
               Pick a question.
               <br />
               <span className="text-white/55">
-                Spend 24 hours answering it.
+                Spend 48 hours answering it.
               </span>
             </h2>
           </div>

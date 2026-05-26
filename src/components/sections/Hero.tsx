@@ -73,7 +73,7 @@ export function Hero() {
           className="inline-flex items-center gap-2 mb-4 sm:mb-6 px-3 py-1.5 border border-[#D4A017]/30 bg-[#D4A017]/[0.06]"
         >
           <span className="text-[9px] sm:text-[10px] tracking-[0.3em] uppercase text-[#D4A017] font-semibold">
-            24-Hour Hackathon
+            48-Hour Hackathon
           </span>
           <span className="text-[#D4A017]/40">·</span>
           <span className="text-[9px] sm:text-[10px] tracking-[0.3em] uppercase text-[#D4A017]/70">

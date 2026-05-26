@@ -16,7 +16,7 @@ export function Schedule() {
             The Program
           </div>
           <h2 className="font-serif text-[2.2rem] sm:text-[3rem] md:text-[4.5rem] leading-[1] tracking-[-0.03em] text-white/90">
-            24 hours.
+            48 hours.
             <br />
             One arc.
           </h2>

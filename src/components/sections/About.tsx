@@ -23,7 +23,7 @@ export function About() {
             </h2>
             <div className="w-12 h-px bg-[#D4A017]/40 mb-6 sm:mb-8" />
             <p className="font-serif italic text-base sm:text-lg text-white/40 leading-relaxed">
-              "If it doesn't ship, it doesn't count."
+              "No web. No mobile. Just text."
             </p>
           </div>
 

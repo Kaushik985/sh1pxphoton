@@ -192,7 +192,7 @@ export function RegistrationForm() {
               id="reg-building"
               name="whatBuilding"
               rows={3}
-              placeholder="An idea, a half-finished side project, or a hunch you want to test in 24 hours…"
+              placeholder="An idea, a half-finished side project, or a hunch you want to test in 48 hours…"
               className="w-full bg-white/[0.04] border border-white/10 px-3 sm:px-4 py-3 sm:py-3.5 text-sm text-white placeholder:text-white/20 focus:outline-none focus:border-[#D4A017]/50 focus:bg-white/[0.06] transition-all resize-none"
             />
           </div>
