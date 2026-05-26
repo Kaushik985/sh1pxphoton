@@ -36,7 +36,7 @@ export function Hero() {
           </span>
         </motion.div>
 
-        <h1 className="font-serif text-[3rem] sm:text-[5rem] md:text-[7rem] lg:text-[9rem] leading-[1.05] tracking-[-0.04em] text-white mb-4 sm:mb-6 gold-text-glow pb-[0.12em]">
+        <h1 className="font-serif text-[3rem] sm:text-[5rem] md:text-[7rem] lg:text-[9rem] leading-[1.05] tracking-[-0.015em] text-white mb-4 sm:mb-6 gold-text-glow pb-[0.12em]">
           {words.map((word, wordIndex) => (
             <span
               key={`${word}-${wordIndex}`}
