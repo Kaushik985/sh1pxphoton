@@ -33,7 +33,7 @@ export function About() {
             </p>
             <p className="text-sm sm:text-[15px] text-white/65 leading-[1.8]">
               Run by the people behind{" "}
-              <span className="text-white/90">Ship Studio</span> and{" "}
+              <span className="text-white/90">SH1P</span> and{" "}
               <span className="text-white/90">Photon</span>. Built for people
               who would rather build something tonight than talk about it for a
               quarter.

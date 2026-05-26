@@ -7,7 +7,7 @@
 export const EVENT = {
   name: "Ship × Photon House",
   shortName: "S × P",
-  tagline: "24 hours. One build. Zero sleep.",
+  tagline: "24 hours. One build.",
   blurb:
     "Wake up Wednesday, lock yourself in Photon House, and try to ship something real before the sun comes up Thursday. That's it. That's the whole pitch.",
   startISO: "2026-06-17T10:00:00-07:00",
@@ -261,7 +261,7 @@ export interface Sponsor {
 export const SPONSORS: readonly Sponsor[] = [
   { name: "Photon", url: "https://photon.codes/", status: "confirmed" },
   {
-    name: "Ship Studio",
+    name: "SH1P",
     url: "https://www.ship-studio.co/",
     status: "confirmed",
   },
@@ -278,7 +278,7 @@ export const STATS = [
 ] as const;
 
 export const SOCIAL_LINKS = [
-  { label: "Ship Studio", url: "https://www.ship-studio.co/" },
+  { label: "SH1P", url: "https://www.ship-studio.co/" },
   { label: "Photon", url: "https://photon.codes/" },
   { label: "GitHub", url: "https://github.com/Kaushik985" },
 ] as const;

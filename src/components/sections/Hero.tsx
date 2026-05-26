@@ -28,7 +28,7 @@ export function Hero() {
           className="inline-flex items-center gap-2 sm:gap-3 mb-6 sm:mb-10"
         >
           <span className="text-[9px] sm:text-[10px] tracking-[0.3em] uppercase text-[#D4A017] font-medium">
-            Ship Studio
+            SH1P
           </span>
           <SmallStar className="w-2.5 h-2.5 sm:w-3 sm:h-3 text-[#D4A017]/50" />
           <span className="text-[9px] sm:text-[10px] tracking-[0.3em] uppercase text-[#D4A017] font-medium">
