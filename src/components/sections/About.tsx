@@ -19,11 +19,11 @@ export function About() {
               <br />
               Ship it.
               <br />
-              Demo it.
+              Show it.
             </h2>
             <div className="w-12 h-px bg-[#D4A017]/40 mb-6 sm:mb-8" />
             <p className="font-serif italic text-base sm:text-lg text-white/40 leading-relaxed">
-              "Velocity is the feature."
+              "If it doesn't ship, it doesn't count."
             </p>
           </div>
 
@@ -32,11 +32,11 @@ export function About() {
               {EVENT.blurb}
             </p>
             <p className="text-sm sm:text-[15px] text-white/65 leading-[1.8]">
-              Powered by <span className="text-white/90">Ship Studio</span>'s
-              founder cohort methodology and{" "}
-              <span className="text-white/90">Photon</span>'s agent-native
-              communication platform. Built for people who'd rather show than
-              tell.
+              Run by the people behind{" "}
+              <span className="text-white/90">Ship Studio</span> and{" "}
+              <span className="text-white/90">Photon</span>. Built for people
+              who would rather build something tonight than talk about it for a
+              quarter.
             </p>
 
             <div className="grid grid-cols-3 gap-4 sm:gap-6 pt-6 sm:pt-8 border-t border-white/5">

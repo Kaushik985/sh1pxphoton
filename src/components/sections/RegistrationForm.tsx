@@ -104,7 +104,7 @@ export function RegistrationForm() {
             Claim your spot.
           </h2>
           <p className="text-xs sm:text-sm text-white/45 px-4">
-            Limited capacity. We confirm via email within a day.
+            Space is tight. We'll confirm by email within a day or so.
           </p>
         </div>
 
@@ -186,13 +186,13 @@ export function RegistrationForm() {
               htmlFor="reg-building"
               className="block text-[9px] sm:text-[10px] tracking-[0.2em] uppercase text-white/45 mb-1.5 sm:mb-2"
             >
-              What are you hacking? Why this hackathon?
+              What are you planning to hack on?
             </label>
             <textarea
               id="reg-building"
               name="whatBuilding"
               rows={3}
-              placeholder="Tell us about your project, your thesis, or what you're hoping to build in 24 hours…"
+              placeholder="An idea, a half-finished side project, or a hunch you want to test in 24 hours…"
               className="w-full bg-white/[0.04] border border-white/10 px-3 sm:px-4 py-3 sm:py-3.5 text-sm text-white placeholder:text-white/20 focus:outline-none focus:border-[#D4A017]/50 focus:bg-white/[0.06] transition-all resize-none"
             />
           </div>

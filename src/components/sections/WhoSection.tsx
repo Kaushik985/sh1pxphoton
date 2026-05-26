@@ -18,11 +18,11 @@ export function WhoSection() {
             Builders who can't sit still.
             <br />
             <span className="text-white/50">
-              Designers who dream in pixels.
+              Designers with strong opinions.
             </span>
             <br />
             <span className="text-white/30">
-              Founders chasing distribution.
+              Founders allergic to slow weeks.
             </span>
           </h2>
         </div>

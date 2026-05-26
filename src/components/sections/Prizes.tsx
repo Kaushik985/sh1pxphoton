@@ -18,7 +18,8 @@ export function Prizes() {
             Three ways to win.
           </h2>
           <p className="mt-4 sm:mt-6 text-xs sm:text-sm text-white/40 max-w-md mx-auto">
-            Prize amounts finalize with sponsors. Bragging rights ship day one.
+            Prize money lands once sponsors confirm. Bragging rights are already
+            locked in.
           </p>
         </div>
 

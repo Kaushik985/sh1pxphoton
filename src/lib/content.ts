@@ -7,9 +7,9 @@
 export const EVENT = {
   name: "Ship × Photon House",
   shortName: "S × P",
-  tagline: "24 hours. One build. One night.",
+  tagline: "24 hours. One build. Zero sleep.",
   blurb:
-    "A 24-hour hackathon for builders, designers, and founders. Show up Wednesday morning. Ship something real by Thursday morning.",
+    "Wake up Wednesday, lock yourself in Photon House, and try to ship something real before the sun comes up Thursday. That's it. That's the whole pitch.",
   startISO: "2026-06-17T10:00:00-07:00",
   endISO: "2026-06-18T10:00:00-07:00",
   dateLabel: "June 17–18, 2026",
@@ -45,25 +45,23 @@ export const TRACKS: readonly Track[] = [
   {
     number: "01",
     title: "Agent-Native UX",
-    question:
-      "What does an app look like when the interface is an agent, not a screen?",
+    question: "Build something that doesn't need a screen.",
     detail:
-      "Build something a user talks to, not clicks through. iMessage, WhatsApp, Slack, voice — pick a channel and make it feel native.",
+      "Drop your product into iMessage, Slack, WhatsApp, or whatever weird channel makes sense. Bonus points if it feels less like a chatbot and more like a friend who's good at their job.",
   },
   {
     number: "02",
     title: "Distribution Hacks",
-    question:
-      "How do you ship a product that finds its users instead of waiting?",
+    question: "Make people use your thing without you having to ask.",
     detail:
-      "Outbound, viral loops, embeds, marketplaces. Show us a growth mechanism that isn't paid ads.",
+      "Cold outbound, embeds, viral loops, marketplaces. Any growth move that doesn't involve a credit card and Google Ads.",
   },
   {
     number: "03",
     title: "Open Track",
-    question: "Build whatever makes you obsessed.",
+    question: "Build whatever you can't stop thinking about.",
     detail:
-      "No theme. We'll judge on velocity, taste, and how alive the demo feels at 9 AM Thursday.",
+      "No rules. No theme. If it makes us go 'wait, how'd you do that' at 9 AM Thursday, you're winning.",
   },
 ] as const;
 
@@ -80,42 +78,42 @@ export const SCHEDULE: readonly ScheduleItem[] = [
     day: "Wed",
     time: "9:30 AM",
     title: "Check-in & Breakfast",
-    desc: "Badges, espresso, and your first round of intros. Form a team or arrive solo.",
+    desc: "Coffee, bagels, name tags. Meet as many strangers as your caffeine can handle.",
     tag: "Arrive",
   },
   {
     day: "Wed",
     time: "10:00 AM",
     title: "Opening Keynote",
-    desc: "Ship × Photon — the thesis behind tonight. Tracks revealed. Judges introduced.",
+    desc: "The actual reason we're all here. Tracks, judges, ground rules. Be on time.",
     tag: "Keynote",
   },
   {
     day: "Wed",
     time: "11:00 AM",
     title: "Hack Starts",
-    desc: "The clock starts. Mentor pods open across the house. Pick your track or go open.",
+    desc: "Clock's running. Pick a track or go rogue. Mentors are floating around if you get stuck.",
     tag: "Build",
   },
   {
     day: "Wed",
     time: "1:00 PM",
     title: "Lunch + Lightning Intros",
-    desc: "Eat together. 30-second project intros around the room.",
+    desc: "Eat. Tell the room what you're building in 30 seconds. Steal ideas shamelessly.",
     tag: "Social",
   },
   {
     day: "Wed",
     time: "6:00 PM",
     title: "Dinner + Check-in Demos",
-    desc: "Show what you've built in 6 hours. Honest feedback. Refactor your plan.",
+    desc: "Six hours in. Show what you've got. Take the feedback. Cry if you need to. Keep going.",
     tag: "Checkpoint",
   },
   {
     day: "Wed",
     time: "11:00 PM",
     title: "Late-Night Office Hours",
-    desc: "Mentors stick around. Coffee restocked. The quiet stretch where the real work happens.",
+    desc: "Coffee restocked. Mentors not asleep yet. This is when the good ideas actually happen.",
     tag: "Mentor",
   },
   {
@@ -129,28 +127,28 @@ export const SCHEDULE: readonly ScheduleItem[] = [
     day: "Thu",
     time: "6:00 AM",
     title: "Breakfast + Final Sprint",
-    desc: "Three hours left. Polish the demo. Cut the scope. Make it work, not perfect.",
+    desc: "Three hours left. Cut the features that aren't working. We mean it.",
     tag: "Sprint",
   },
   {
     day: "Thu",
     time: "9:00 AM",
     title: "Hack Ends",
-    desc: "Tools down. Set up your demo station. Stretch.",
+    desc: "Step away from the laptop. Set up your demo. Touch grass for ten minutes.",
     tag: "Stop",
   },
   {
     day: "Thu",
     time: "9:30 AM",
     title: "Final Demos",
-    desc: "Three minutes each. Live, in front of judges and the whole room.",
+    desc: "Three minutes each. Live, in front of everyone. No slides allowed (mostly kidding).",
     tag: "Demos",
   },
   {
     day: "Thu",
     time: "10:00 AM",
     title: "Awards + Group Photo",
-    desc: "Winners announced. Photo on the steps. Go sleep.",
+    desc: "Winners announced. Photo on the steps. Then go home and pass out.",
     tag: "Close",
   },
 ] as const;
@@ -167,31 +165,31 @@ export const ROLES: readonly Role[] = [
     title: "Builders",
     count: "~50 spots",
     detail:
-      "Engineers shipping in any stack. The ones who can go from idea to deploy without three meetings first.",
+      "If 'just ship it' is your love language, this is for you. Any stack, any level. We don't care what's in your editor.",
     bullets: [
       "Write the code that runs the demo",
-      "Pick a track or go open",
-      "Mentor pods on call all night",
+      "Pick a track or go rogue",
+      "Mentors around all night when you get stuck",
     ],
   },
   {
     title: "Designers",
     count: "~20 spots",
     detail:
-      "UI, UX, motion, brand. People who can tell when a product feels alive vs. when it just works.",
+      "UI, UX, motion, brand — anyone whose pixels make people stop scrolling. Pair with a builder and make their demo look unfair.",
     bullets: [
       "Own the demo's first impression",
       "Pair with builders on real flows",
-      "Show your craft on the projector",
+      "Make the projector earn its keep",
     ],
   },
   {
     title: "Founders",
     count: "~10 spots",
     detail:
-      "Validating distribution, not just an idea. You bring the customer hypothesis we can test in 24 hours.",
+      "You've got an idea and a hunch about who it's for. Bring both. By Thursday morning it'll have actual users or actual feedback.",
     bullets: [
-      "Frame the user problem on Day 0",
+      "Frame the problem before anyone writes code",
       "Talk to real users mid-hack",
       "Pitch the demo, not the deck",
     ],
@@ -208,17 +206,17 @@ export const PRIZES: readonly Prize[] = [
   {
     title: "Grand Prize",
     amount: "$TBA",
-    desc: "Best overall hack. Picked by the room and the judges. Velocity counts.",
+    desc: "The hack everyone's still talking about over brunch on Sunday. Judges pick; the room weighs in.",
   },
   {
     title: "Best Distribution Hack",
     amount: "$TBA",
-    desc: "Sharpest answer to 'how does this find users?' Bonus points for a real signup live on stage.",
+    desc: "For the team that figures out how their thing actually gets in front of people. Extra credit if you collect a real signup mid-demo.",
   },
   {
     title: "Best Agent-Native Demo",
     amount: "$TBA",
-    desc: "The hack that makes you forget there used to be a screen. Voice, chat, or anything weirder.",
+    desc: "Whoever builds the thing that doesn't feel like an app. Chat, voice, telepathy — surprise us.",
   },
 ] as const;
 
@@ -230,27 +228,27 @@ export interface FaqItem {
 export const FAQ: readonly FaqItem[] = [
   {
     q: "Who can join?",
-    a: "Builders, designers, and founders at any stage. We're optimizing for people who ship — students, indie hackers, and early-stage operators all welcome. If you can show up for 24 hours and put something in front of judges, you're in.",
+    a: "Anyone who can stay up for 24 hours and put something on a projector at the end. Students, indie hackers, full-time engineers, people who started coding last month — all welcome.",
   },
   {
     q: "Do I need a team?",
-    a: "No. Show up solo and we'll help you find collaborators in the first hour. Teams are 1–4 people. You can also bring your own crew.",
+    a: "Nope. Roll up solo and we'll match you with people in the first hour. Or bring your own crew. Teams are 1 to 4. Whatever works.",
   },
   {
     q: "What if I'm a beginner?",
-    a: "Come anyway. Mentors are there to unblock you, and a track like Distribution is just as much about story and pitch as it is about code.",
+    a: "Come anyway. Mentors are there to unstick you, and the Distribution track is way more about story than code. Plenty of room to learn.",
   },
   {
     q: "What do you provide?",
-    a: "Meals (breakfast, lunch, dinner, midnight snack, Thursday breakfast), coffee on demand, wifi, mentor pods, swag, and a place to crash if you need to nap. Bring your own laptop.",
+    a: "Five meals, unlimited coffee, wifi that actually works, mentor pods, swag, and a couch for napping. Bring a laptop. And your charger. Seriously, do not forget the charger.",
   },
   {
     q: "Where exactly?",
-    a: "Photon House in San Francisco. Exact address goes out 48 hours before the event to confirmed registrants.",
+    a: "Photon House in San Francisco. We'll send the address 48 hours before the event to everyone who's registered.",
   },
   {
     q: "What about IP and ownership?",
-    a: "You keep everything you build. We don't take equity, code, or rights to your work. We just want to see what you ship.",
+    a: "It's all yours. No equity, no rights grab, no fine print. We just want to be in the room when you build it.",
   },
 ] as const;
 
