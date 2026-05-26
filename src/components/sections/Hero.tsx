@@ -20,7 +20,7 @@ export function Hero() {
 
       <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,rgba(212,160,23,0.08)_0%,transparent_70%)] pointer-events-none" />
 
-      <div className="relative z-10 text-center max-w-5xl mx-auto px-4 sm:px-6 pt-20 sm:pt-14 pb-24">
+      <div className="relative z-10 text-center max-w-6xl mx-auto px-4 sm:px-6 pt-20 sm:pt-14 pb-24">
         <motion.div
           initial={{ opacity: 0, y: 10 }}
           animate={{ opacity: 1, y: 0 }}
@@ -36,7 +36,7 @@ export function Hero() {
           </span>
         </motion.div>
 
-        <h1 className="font-serif text-[3rem] sm:text-[5rem] md:text-[7rem] lg:text-[9rem] leading-[1.05] tracking-[-0.015em] text-white mb-4 sm:mb-6 gold-text-glow pb-[0.12em]">
+        <h1 className="font-serif text-[2.5rem] sm:text-[4rem] md:text-[5.5rem] lg:text-[7rem] leading-[1.05] tracking-[-0.015em] text-white mb-4 sm:mb-6 gold-text-glow pb-[0.12em] whitespace-nowrap">
           {words.map((word, wordIndex) => (
             <span
               key={`${word}-${wordIndex}`}
