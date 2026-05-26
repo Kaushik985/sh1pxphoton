@@ -36,11 +36,15 @@ export function Hero() {
           </span>
         </motion.div>
 
-        <h1 className="font-serif text-[3rem] sm:text-[5rem] md:text-[7rem] lg:text-[9rem] leading-[0.85] tracking-[-0.04em] text-white mb-4 sm:mb-6 gold-text-glow">
+        <h1 className="font-serif text-[3rem] sm:text-[5rem] md:text-[7rem] lg:text-[9rem] leading-[1.05] tracking-[-0.04em] text-white mb-4 sm:mb-6 gold-text-glow pb-[0.12em]">
           {words.map((word, wordIndex) => (
             <span
               key={`${word}-${wordIndex}`}
-              className="inline-block mr-3 sm:mr-4 last:mr-0"
+              className={
+                word === "×"
+                  ? "inline-block mr-3 sm:mr-4 last:mr-0 px-[0.05em] text-[#D4A017]"
+                  : "inline-block mr-3 sm:mr-4 last:mr-0 px-[0.05em] text-transparent bg-clip-text bg-gradient-to-b from-white to-white/70"
+              }
             >
               {word.split("").map((letter, letterIndex) => (
                 <motion.span
@@ -53,11 +57,7 @@ export function Hero() {
                     stiffness: 150,
                     damping: 25,
                   }}
-                  className={
-                    word === "×"
-                      ? "inline-block text-[#D4A017]"
-                      : "inline-block text-transparent bg-clip-text bg-gradient-to-b from-white to-white/70"
-                  }
+                  className="inline-block"
                 >
                   {letter}
                 </motion.span>
