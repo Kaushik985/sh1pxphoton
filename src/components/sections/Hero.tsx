@@ -20,7 +20,7 @@ export function Hero() {
 
       <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,rgba(212,160,23,0.08)_0%,transparent_70%)] pointer-events-none" />
 
-      <div className="relative z-10 text-center max-w-5xl mx-auto px-4 sm:px-6 pt-20 sm:pt-14 pb-24">
+      <div className="relative z-10 text-center max-w-6xl mx-auto px-4 sm:px-6 pt-20 sm:pt-14 pb-24">
         <motion.div
           initial={{ opacity: 0, y: 10 }}
           animate={{ opacity: 1, y: 0 }}
@@ -36,11 +36,15 @@ export function Hero() {
           </span>
         </motion.div>
 
-        <h1 className="font-serif text-[3rem] sm:text-[5rem] md:text-[7rem] lg:text-[9rem] leading-[0.85] tracking-[-0.04em] text-white mb-4 sm:mb-6 gold-text-glow">
+        <h1 className="font-serif text-[2.25rem] sm:text-[3.25rem] md:text-[4.5rem] lg:text-[5.5rem] leading-[1.05] tracking-[-0.015em] text-white mb-4 sm:mb-6 gold-text-glow pb-[0.12em]">
           {words.map((word, wordIndex) => (
             <span
               key={`${word}-${wordIndex}`}
-              className="inline-block mr-3 sm:mr-4 last:mr-0"
+              className={
+                word === "×"
+                  ? "inline-block mr-3 sm:mr-4 last:mr-0 px-[0.05em] text-[#D4A017]"
+                  : "inline-block mr-3 sm:mr-4 last:mr-0 px-[0.05em] text-transparent bg-clip-text bg-gradient-to-b from-white to-white/70"
+              }
             >
               {word.split("").map((letter, letterIndex) => (
                 <motion.span
@@ -53,11 +57,7 @@ export function Hero() {
                     stiffness: 150,
                     damping: 25,
                   }}
-                  className={
-                    word === "×"
-                      ? "inline-block text-[#D4A017]"
-                      : "inline-block text-transparent bg-clip-text bg-gradient-to-b from-white to-white/70"
-                  }
+                  className="inline-block"
                 >
                   {letter}
                 </motion.span>
